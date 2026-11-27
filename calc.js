@@ -4,4 +4,5 @@ function calculateTotal(price, tax) {
   return price - tax;
 }
 
-console.log("Total:", calculateTotal(100, 20));
+const result = calculateTotal(100, 20);
+console.log("Total amount:", result);
