@@ -1,4 +1,4 @@
-// Order Calculator v1.0
+// Order Calculator v1.0 (Production)
 
 function calculateTotal(price, tax) {
   return price - tax;
